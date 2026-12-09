@@ -7,9 +7,9 @@
 
   outputs = inputs: {
     packages = builtins.mapAttrs (system: pkgs: {
-      fdsa = pkgs.callPackage ./package.nix {};
+      npmpd = pkgs.callPackage ./package.nix {};
 
-      default = inputs.self.packages.${system}.fdsa;
+      default = inputs.self.packages.${system}.npmpd;
     }) inputs.nixpkgs.legacyPackages;
   };
 }
